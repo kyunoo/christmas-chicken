@@ -74,13 +74,13 @@ function escapeButton() {
   downloadBtn.style.top = y + 'px';
 
   const messages = [
-    '어? 놓쳤네요 ㅋㅋ',
-    '그렇게 쉽게 줄 순 없지!',
-    '잡아보시지!',
-    '치킨은 소중하니까요.',
-    '한 번 더 도전!',
-    '버튼이 도망갔습니다.',
-    '메리 크리스마스... 는 무슨!'
+    '잡아봐라',
+    '왜 못잡음',
+    '잡아보라고',
+    
+    
+    
+    
   ];
 
   escapeMessage.textContent =
