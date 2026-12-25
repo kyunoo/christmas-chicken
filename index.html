@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b19">
+  <title>Christmas Chicken 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" id="snow"></div>
+
+  <main class="container">
+    <header>
+      <div class="tag">DECEMBER 25 · CHRISTMAS EVENT</div>
+      <h1>Christmas <span>Chicken</span></h1>
+      <p>10개의 선물 중 단 하나를 선택하세요.</p>
+    </header>
+
+    <section class="game">
+      <div class="status" id="status">
+        🎄 당신을 위한 크리스마스 선물이 준비됐습니다.
+      </div>
+
+      <div class="gifts" id="gifts">
+        <button class="gift" data-index="0"><span>🎁</span><small>GIFT 01</small></button>
+        <button class="gift" data-index="1"><span>🎁</span><small>GIFT 02</small></button>
+        <button class="gift" data-index="2"><span>🎁</span><small>GIFT 03</small></button>
+        <button class="gift" data-index="3"><span>🎁</span><small>GIFT 04</small></button>
+        <button class="gift" data-index="4"><span>🎁</span><small>GIFT 05</small></button>
+        <button class="gift" data-index="5"><span>🎁</span><small>GIFT 06</small></button>
+        <button class="gift" data-index="6"><span>🎁</span><small>GIFT 07</small></button>
+        <button class="gift" data-index="7"><span>🎁</span><small>GIFT 08</small></button>
+        <button class="gift" data-index="8"><span>🎁</span><small>GIFT 09</small></button>
+        <button class="gift" data-index="9"><span>🎁</span><small>GIFT 10</small></button>
+      </div>
+
+      <div class="result hidden" id="result">
+        <div class="result-label">CONGRATULATIONS!</div>
+        <h2>치킨 당첨</h2>
+        <p>축하합니다!</p>
+
+        <div class="coupon">
+          <img src="assets/chicken.png" alt="치킨 기프티콘"
+               onerror="this.style.display='none'; document.getElementById('imageFallback').style.display='block'">
+          <div id="imageFallback"><br>CHICKEN GIFTICON</div>
+        </div>
+
+        <div class="download-area">
+          <button id="downloadBtn">기프티콘 다운로드 ↓</button>
+          <p id="escapeMessage">버튼을 눌러 기프티콘을 받아보세요</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>MADE WITH CHRISTMAS SPIRIT</span>
+      <span>© 2026 CHRISTMAS EVENT</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
